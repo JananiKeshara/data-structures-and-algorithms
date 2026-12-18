@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Data Structures and Algorithms
 
 A structured learning and problem-solving portfolio using **Java and Python**.
@@ -69,3 +70,7 @@ This repository represents my ongoing learning journey. I aim to improve through
 
 **Focus:** Data Structures, Algorithms and Problem Solving  
 **Languages:** Java and Python
+=======
+# data-structures-and-algorithms
+Java and Python DSA learning and problem-solving portfolio
+>>>>>>> 83accaf54ce27d0daac20a8feff47c7a8a83c219
